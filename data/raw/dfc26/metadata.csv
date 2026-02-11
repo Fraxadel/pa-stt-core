@@ -1,0 +1,5 @@
+collect_id_ref,platform_ref,incidence_ref,mode,start_time_ref
+CAPELLA_SLC_MASTER,Capella-7,35.2,Spotlight,2025-01-01T12:00:00Z
+CAPELLA_SLC_SLAVE,Capella-8,34.8,Spotlight,2025-01-15T12:00:00Z
+1001,Capella-7,35.0,Spotlight,2025-01-01T00:00:00Z
+1002,Capella-8,35.5,Spotlight,2025-01-15T00:00:00Z

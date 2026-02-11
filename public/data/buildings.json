@@ -1,0 +1,93 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "bbox": [
+      43.599,
+      1.439,
+      43.601,
+      1.441
+    ],
+    "count": 2,
+    "engine": "PA-STT-Mock"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1001,
+        "name": "Mock Building A",
+        "height": 15.0,
+        "risk_score": 0.93,
+        "avg_velocity": -12.87,
+        "min_velocity": -18.62,
+        "insar_points_count": 480
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.4395,
+              43.5995
+            ],
+            [
+              1.4405,
+              43.5995
+            ],
+            [
+              1.4405,
+              43.6005
+            ],
+            [
+              1.4395,
+              43.6005
+            ],
+            [
+              1.4395,
+              43.5995
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1002,
+        "name": "Mock Building B",
+        "height": 25.0,
+        "risk_score": 0.78,
+        "avg_velocity": -11.1,
+        "min_velocity": -15.64,
+        "insar_points_count": 60
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.4406,
+              43.6006
+            ],
+            [
+              1.441,
+              43.6006
+            ],
+            [
+              1.441,
+              43.601
+            ],
+            [
+              1.4406,
+              43.601
+            ],
+            [
+              1.4406,
+              43.6006
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
